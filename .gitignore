@@ -1,0 +1,43 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node (if any)
+node_modules/
+
+# Build and distribution
+dist/
+build/
+*.whl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific (runtime)
+data/output/
+logs/
+tmp/
+temp/
+.cache/
+*.log
+*.tmp
+*.temp
+
+# Round metadata (must not enter project)
+score.json
